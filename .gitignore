@@ -1,0 +1,4 @@
+client1-data/*
+client2-data/*
+minio-data
+mlflow-data
